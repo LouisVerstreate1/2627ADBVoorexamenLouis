@@ -10,7 +10,14 @@ for (let index = 0; index <= 20; index++) {
 } 
 
 //3 
-//const=[10,9,5,8,4,2,3,6,8] 
+const getallen=[10,9,5,8,4,2,3,6,8] 
+for (let i = 0; i < getallen.length;i+2 ) {
+    console.log(i)  
+} 
+
+    console.log(getallen);
+
+
 
     
 
@@ -18,7 +25,8 @@ for (let index = 0; index <= 20; index++) {
 
 
 //4 
-Math.floor(Math.random() * 6) + 1;
-//5
+//Math.floor(Math.random() * 6) + 1;
+//5 
+const zakgeld=240 
 
 
