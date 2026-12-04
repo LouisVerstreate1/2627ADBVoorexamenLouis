@@ -25,8 +25,12 @@ for (let i = 0; i < getallen.length;i+2 ) {
 
 
 //4 
-//Math.floor(Math.random() * 6) + 1;
+//Math.floor(Math.random() * 6) + 1; 
+for (let index = Math.floor(Math.random() * 6) + 1;; index < 6; ) {
+    const element = array[index];
+    
+}
 //5 
-const zakgeld=240 
+//const zakgeld=240 
 
 
